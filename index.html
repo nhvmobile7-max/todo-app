@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo App - Quản Lý Công Việc</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="todo-app">
+            <div class="header">
+                <h1>📝 My Todo List</h1>
+                <p class="subtitle">Quản lý công việc hàng ngày của bạn</p>
+            </div>
+
+            <div class="input-section">
+                <input 
+                    type="text" 
+                    id="todoInput" 
+                    class="todo-input" 
+                    placeholder="Thêm công việc mới..."
+                    autocomplete="off"
+                >
+                <button class="add-btn" id="addBtn">➕ Thêm</button>
+            </div>
+
+            <div class="stats">
+                <div class="stat">
+                    <span class="stat-label">Tổng:</span>
+                    <span class="stat-value" id="totalCount">0</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-label">Hoàn thành:</span>
+                    <span class="stat-value completed" id="completedCount">0</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-label">Còn lại:</span>
+                    <span class="stat-value pending" id="pendingCount">0</span>
+                </div>
+            </div>
+
+            <div class="filter-section">
+                <button class="filter-btn active" data-filter="all">Tất cả</button>
+                <button class="filter-btn" data-filter="active">Chưa hoàn thành</button>
+                <button class="filter-btn" data-filter="completed">Đã hoàn thành</button>
+            </div>
+
+            <ul class="todo-list" id="todoList">
+                <!-- Todos will be added here -->
+            </ul>
+
+            <div class="empty-state" id="emptyState">
+                <div class="empty-icon">📋</div>
+                <p>Không có công việc nào</p>
+                <p class="empty-subtitle">Hãy thêm công việc mới để bắt đầu</p>
+            </div>
+
+            <div class="actions">
+                <button class="clear-btn" id="clearBtn">🗑️ Xóa Hoàn Thành</button>
+                <button class="clear-all-btn" id="clearAllBtn">🔥 Xóa Tất Cả</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
